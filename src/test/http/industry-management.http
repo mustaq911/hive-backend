@@ -1,0 +1,73 @@
+### Get all industries
+GET http://localhost:8081/api/v1/industries
+Accept: application/json
+
+### Get paginated industries
+GET http://localhost:8081/api/v1/industries/paged?page=0&size=10&sort=name,asc
+Accept: application/json
+
+### Get a specific industry
+GET http://localhost:8081/api/v1/industries/1
+Accept: application/json
+
+### Create a new industry
+POST http://localhost:8081/api/v1/industries
+Content-Type: application/json
+Accept: application/json
+
+{
+  "code": "IT",
+  "name": "Information Technology"
+}
+
+### Update an industry
+PUT http://localhost:8081/api/v1/industries/1
+Content-Type: application/json
+Accept: application/json
+
+{
+  "code": "IT",
+  "name": "Information Technology Updated"
+}
+
+### Delete an industry
+DELETE http://localhost:8081/api/v1/industries/1
+Accept: application/json
+
+### Get all specializations for an industry
+GET http://localhost:8081/api/v1/industries/1/specializations
+Accept: application/json
+
+### Get paginated specializations for an industry
+GET http://localhost:8081/api/v1/industries/1/specializations/paged?page=0&size=10&sort=name,asc
+Accept: application/json
+
+### Get a specific specialization
+GET http://localhost:8081/api/v1/industries/1/specializations/1
+Accept: application/json
+
+### Create a new specialization
+POST http://localhost:8081/api/v1/industries/1/specializations
+Content-Type: application/json
+Accept: application/json
+
+{
+  "industryId": 1,
+  "code": "SWE",
+  "name": "Software Engineering"
+}
+
+### Update a specialization
+PUT http://localhost:8081/api/v1/industries/1/specializations/1
+Content-Type: application/json
+Accept: application/json
+
+{
+  "industryId": 1,
+  "code": "SWE",
+  "name": "Software Engineering Updated"
+}
+
+### Delete a specialization
+DELETE http://localhost:8081/api/v1/industries/1/specializations/1
+Accept: application/json 

@@ -1,0 +1,219 @@
+### Variables
+@baseUrl = http://localhost:8081/api/v1
+@employeeId = 1
+
+### Get all documents for an employee
+GET {{baseUrl}}/employees/{{employeeId}}/documents
+Accept: application/json
+
+### Get a specific document
+GET {{baseUrl}}/employees/{{employeeId}}/documents/1
+Accept: application/json
+
+### Create Employee Identification Document
+POST {{baseUrl}}/employees/{{employeeId}}/documents
+Content-Type: application/json
+Accept: application/json
+
+{
+    "name": "Employee Identification (NIC)",
+    "requirement": "MANDATORY",
+    "documentRef": "550e8400-e29b-41d4-a716-446655440000",
+    "remarks": "National Identity Card"
+}
+
+### Create Recruitment Requisition Form
+POST {{baseUrl}}/employees/{{employeeId}}/documents
+Content-Type: application/json
+Accept: application/json
+
+{
+    "name": "Recruitment Requisition Form",
+    "requirement": "MANDATORY",
+    "documentRef": "550e8400-e29b-41d4-a716-446655440001",
+    "remarks": "Approved by HR Manager"
+}
+
+### Create Probation Evaluation Form
+POST {{baseUrl}}/employees/{{employeeId}}/documents
+Content-Type: application/json
+Accept: application/json
+
+{
+    "name": "Probation Evaluation Form",
+    "requirement": "MANDATORY",
+    "documentRef": "550e8400-e29b-41d4-a716-446655440002",
+    "remarks": "Completed after 6 months probation"
+}
+
+### Create Employment Confirmation Letter
+POST {{baseUrl}}/employees/{{employeeId}}/documents
+Content-Type: application/json
+Accept: application/json
+
+{
+    "name": "Employment Confirmation Letter",
+    "requirement": "MANDATORY",
+    "documentRef": "550e8400-e29b-41d4-a716-446655440003",
+    "remarks": "Issued after successful probation"
+}
+
+### Create Candidate Evaluation Form
+POST {{baseUrl}}/employees/{{employeeId}}/documents
+Content-Type: application/json
+Accept: application/json
+
+{
+    "name": "Candidate Evaluation Form",
+    "requirement": "MANDATORY",
+    "documentRef": "550e8400-e29b-41d4-a716-446655440004",
+    "remarks": "Completed during interview process"
+}
+
+### Create Candidate Reference Form
+POST {{baseUrl}}/employees/{{employeeId}}/documents
+Content-Type: application/json
+Accept: application/json
+
+{
+    "name": "Candidate Reference Form",
+    "requirement": "MANDATORY",
+    "documentRef": "550e8400-e29b-41d4-a716-446655440005",
+    "remarks": "Reference check completed"
+}
+
+### Create Bank Account Confirmation
+POST {{baseUrl}}/employees/{{employeeId}}/documents
+Content-Type: application/json
+Accept: application/json
+
+{
+    "name": "Bank Account Confirmation",
+    "requirement": "MANDATORY",
+    "documentRef": "550e8400-e29b-41d4-a716-446655440006",
+    "remarks": "For salary payment"
+}
+
+### Create Police Clearance Report
+POST {{baseUrl}}/employees/{{employeeId}}/documents
+Content-Type: application/json
+Accept: application/json
+
+{
+    "name": "Police Clearance Report",
+    "requirement": "MANDATORY",
+    "documentRef": "550e8400-e29b-41d4-a716-446655440007",
+    "remarks": "Valid for 6 months"
+}
+
+### Create Code of Conduct
+POST {{baseUrl}}/employees/{{employeeId}}/documents
+Content-Type: application/json
+Accept: application/json
+
+{
+    "name": "Code of Conduct",
+    "requirement": "MANDATORY",
+    "documentRef": "550e8400-e29b-41d4-a716-446655440008",
+    "remarks": "Signed by employee"
+}
+
+### Create Appointment Letter
+POST {{baseUrl}}/employees/{{employeeId}}/documents
+Content-Type: application/json
+Accept: application/json
+
+{
+    "name": "Appointment Letter",
+    "requirement": "MANDATORY",
+    "documentRef": "550e8400-e29b-41d4-a716-446655440009",
+    "remarks": "Original copy"
+}
+
+### Create Resignation Letter
+POST {{baseUrl}}/employees/{{employeeId}}/documents
+Content-Type: application/json
+Accept: application/json
+
+{
+    "name": "Resignation Letter",
+    "requirement": "MANDATORY",
+    "documentRef": "550e8400-e29b-41d4-a716-446655440010",
+    "remarks": "Received on 2024-03-01"
+}
+
+### Create Exit Interview
+POST {{baseUrl}}/employees/{{employeeId}}/documents
+Content-Type: application/json
+Accept: application/json
+
+{
+    "name": "Exit Interview",
+    "requirement": "MANDATORY",
+    "documentRef": "550e8400-e29b-41d4-a716-446655440011",
+    "remarks": "Completed on last working day"
+}
+
+### Create Service Letter
+POST {{baseUrl}}/employees/{{employeeId}}/documents
+Content-Type: application/json
+Accept: application/json
+
+{
+    "name": "Service Letter",
+    "requirement": "MANDATORY",
+    "documentRef": "550e8400-e29b-41d4-a716-446655440012",
+    "remarks": "Issued upon request"
+}
+
+### Create Resignation Acceptance Letter
+POST {{baseUrl}}/employees/{{employeeId}}/documents
+Content-Type: application/json
+Accept: application/json
+
+{
+    "name": "Resignation Acceptance Letter",
+    "requirement": "MANDATORY",
+    "documentRef": "550e8400-e29b-41d4-a716-446655440013",
+    "remarks": "Approved by HR Manager"
+}
+
+### Create Proof of Employment Approval
+POST {{baseUrl}}/employees/{{employeeId}}/documents
+Content-Type: application/json
+Accept: application/json
+
+{
+    "name": "Proof of Employment Approval",
+    "requirement": "MANDATORY",
+    "documentRef": "550e8400-e29b-41d4-a716-446655440014",
+    "remarks": "For visa application"
+}
+
+### Create Personal Information Consent
+POST {{baseUrl}}/employees/{{employeeId}}/documents
+Content-Type: application/json
+Accept: application/json
+
+{
+    "name": "Personal Information Consent",
+    "requirement": "MANDATORY",
+    "documentRef": "550e8400-e29b-41d4-a716-446655440015",
+    "remarks": "Data protection compliance"
+}
+
+### Update a document
+PUT {{baseUrl}}/employees/{{employeeId}}/documents/1
+Content-Type: application/json
+Accept: application/json
+
+{
+    "name": "Employee Identification (NIC) - Updated",
+    "requirement": "MANDATORY",
+    "documentRef": "550e8400-e29b-41d4-a716-446655440000",
+    "remarks": "Updated NIC details"
+}
+
+### Delete a document
+DELETE {{baseUrl}}/employees/{{employeeId}}/documents/1
+Accept: application/json 

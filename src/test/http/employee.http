@@ -1,0 +1,132 @@
+### Variables
+@baseUrl = http://localhost:8081/api/v1/employees
+@contentType = application/json
+
+### Get all employees
+GET {{baseUrl}}
+Accept: {{contentType}}
+
+### Get employees with pagination
+GET {{baseUrl}}/paged?page=0&size=10&sort=firstName,asc
+Accept: {{contentType}}
+
+### Get employee by ID
+GET {{baseUrl}}/1
+Accept: {{contentType}}
+
+### Search employees by name
+GET {{baseUrl}}/search?query=John&page=0&size=10
+Accept: {{contentType}}
+
+### Get employee by NIC
+GET {{baseUrl}}/by-nic/ABCD12345
+Accept: {{contentType}}
+
+### Get employee by passport
+GET {{baseUrl}}/by-passport/P12345678
+Accept: {{contentType}}
+
+### Create a new employee
+POST {{baseUrl}}
+Content-Type: {{contentType}}
+
+{
+  "title": "Mr",
+  "firstName": "John",
+  "surname": "Doe",
+  "gender": "MALE",
+  "dateOfBirth": "1990-01-15",
+  "cityOfBirth": "New York",
+  "countryOfBirth": "United States",
+  "maritalStatus": "SINGLE",
+  "religion": "CHRISTIANITY",
+  "nationality": "American",
+  "bloodGroup": "O_POSITIVE",
+  "identification": {
+    "nic": "ABCD12345",
+    "passport": "P12345678",
+    "passportExpiryDate": "2030-01-15"
+  }
+}
+
+### Update an existing employee
+PUT {{baseUrl}}/1
+Content-Type: {{contentType}}
+
+{
+  "title": "Mr",
+  "firstName": "John",
+  "surname": "Smith",
+  "gender": "MALE",
+  "dateOfBirth": "1990-01-15",
+  "cityOfBirth": "New York",
+  "countryOfBirth": "United States",
+  "maritalStatus": "MARRIED",
+  "religion": "CHRISTIANITY",
+  "nationality": "American",
+  "bloodGroup": "O_POSITIVE",
+  "identification": {
+    "nic": "ABCD12345",
+    "passport": "P12345678",
+    "passportExpiryDate": "2030-01-15"
+  }
+}
+
+### Delete an employee
+DELETE {{baseUrl}}/1
+
+### Example with validation errors (missing required fields)
+POST {{baseUrl}}
+Content-Type: {{contentType}}
+
+{
+  "title": "Mr",
+  "surname": "Doe",
+  "gender": "MALE"
+}
+
+### Create employee with different religion
+POST {{baseUrl}}
+Content-Type: {{contentType}}
+
+{
+  "title": "Ms",
+  "firstName": "Jane",
+  "surname": "Doe",
+  "gender": "FEMALE",
+  "dateOfBirth": "1992-05-20",
+  "cityOfBirth": "London",
+  "countryOfBirth": "United Kingdom",
+  "maritalStatus": "SINGLE",
+  "religion": "HINDUISM",
+  "nationality": "British",
+  "bloodGroup": "A_POSITIVE",
+  "identification": {
+    "nic": "UK12345",
+    "passport": "GB98765432",
+    "passportExpiryDate": "2028-07-30"
+  }
+}
+
+### Create employee with different blood group
+POST {{baseUrl}}
+Content-Type: {{contentType}}
+
+{
+  "title": "Dr",
+  "firstName": "Robert",
+  "surname": "Johnson",
+  "gender": "MALE",
+  "dateOfBirth": "1985-11-10",
+  "cityOfBirth": "Sydney",
+  "countryOfBirth": "Australia",
+  "maritalStatus": "MARRIED",
+  "religion": "ATHEISM",
+  "nationality": "Australian",
+  "bloodGroup": "AB_NEGATIVE",
+  "identification": {
+    "nic": "AUS9876",
+    "passport": "AU76543210",
+    "passportExpiryDate": "2029-12-15"
+  }
+} 

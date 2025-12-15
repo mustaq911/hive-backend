@@ -1,0 +1,50 @@
+### Get all employment histories for an employee
+GET http://localhost:8081/api/v1/employees/1/employment-history
+Accept: application/json
+
+### Get paginated employment histories for an employee
+GET http://localhost:8081/api/v1/employees/1/employment-history/paged?page=0&size=10&sort=fromDate,desc
+Accept: application/json
+
+### Get a specific employment history
+GET http://localhost:8081/api/v1/employees/1/employment-history/1
+Accept: application/json
+
+### Create a new employment history
+POST http://localhost:8081/api/v1/employees/1/employment-history
+Content-Type: application/json
+Accept: application/json
+
+{
+  "placeOfWork": "Tech Solutions Inc",
+  "fromDate": "2020-01-01",
+  "toDate": "2022-12-31",
+  "designation": "Senior Software Engineer",
+  "spanOfControl": "Team Lead",
+  "directReporting": "CTO",
+  "industryId": 1,
+  "specializationId": 1,
+  "serviceLetterId": 1
+}
+
+### Update an employment history
+PUT http://localhost:8081/api/v1/employees/1/employment-history/2
+Content-Type: application/json
+Accept: application/json
+
+{
+  "placeOfWork": "Tech Solutions Inc",
+  "fromDate": "2020-01-01",
+  "toDate": "2023-12-31",
+  "designation": "Principal Software Engineer",
+  "spanOfControl": "Team Lead",
+
+  "directReporting": "CTO",
+  "industryId": 1,
+  "specializationId": 1,
+  "serviceLetterId": 1
+}
+
+### Delete an employment history
+DELETE http://localhost:8081/api/v1/employees/1/employment-history/1
+Accept: application/json 

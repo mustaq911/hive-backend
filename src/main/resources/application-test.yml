@@ -1,0 +1,37 @@
+spring:
+  application:
+    name: human-resources-service
+  datasource:
+    url: jdbc:mysql://hive.c2x0qwq6yr6q.us-east-1.rds.amazonaws.com:3306/hive_hr
+    username: admin   
+    password: Truen44Love
+    driver-class-name : com.mysql.cj.jdbc.Driver
+    #driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        # dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+        dialect: org.hibernate.dialect.MySQLDialect
+    show-sql: true
+    database-platform: org.hibernate.dialect.MySQLDialect
+#  flyway:
+#    enabled: true
+#    baseline-on-migrate: true
+#    locations: classpath:db/migration
+#    table: flyway_schema_history
+#    sql-migration-prefix: V
+#    repeatable-sql-migration-prefix: R
+#    sql-migration-separator: __
+#    sql-migration-suffixes: .sql
+
+server:
+  port: 8081
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+      
